@@ -1,0 +1,109 @@
+* { 
+    box-sizing: border-box; 
+    margin: 0;
+    padding: 0;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  line-height: 1.5;
+  background: #f6f7f9;
+  color: #111;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+h1 { font-size: 1.6rem; margin: 0 0 12px; }
+h2 { margin: 0 0 8px; font-size: 1.2rem; }
+h3 { margin: 16px 0 8px; font-size: 1rem; }
+
+.card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 16px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.06);
+  margin-bottom: 16px;
+  position: relative;
+}
+
+.form label {
+  display: grid;
+  gap: 6px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+input, textarea, button {
+  font: inherit;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #dcdfe4;
+  border-radius: 10px;
+  background: #fff;
+}
+
+textarea { min-height: 120px; resize: vertical; }
+
+.btn {
+  margin-top: 8px;
+  padding: 10px 14px;
+  border: 0;
+  border-radius: 999px;
+  background: #1f6feb;
+  color: #fff;
+  cursor: pointer;
+}
+
+.btn:hover { filter: brightness(0.95); }
+
+.btn.danger {
+  background: #e74c3c;
+  position: absolute;
+  right: 0;
+  bottom: 1rem;
+}
+
+.btn.link {
+  background: transparent;
+  color: #1f6feb;
+  padding: 0;
+}
+
+.btn.small { font-size: 0.9rem; }
+
+.post .meta {
+  color: #6b7280;
+  font-size: 0.9rem;
+  margin: 4px 0 10px;
+}
+
+
+.comments { margin-top: 12px; }
+.comment-list { list-style: none; padding: 0; margin: 0 0 12px; }
+.comment {
+  border: 1px solid #eef0f3;
+  border-radius: 10px;
+  padding: 10px 12px;
+  margin-bottom: 10px;
+  background: #fafbfc;
+}
+.comment-head { font-weight: 600; margin-bottom: 4px; }
+
+
+@media (max-width: 480px) {
+  h1 { font-size: 1.4rem; }
+  .btn { width: 100%; }
+}
+ 
+h1 {
+    text-align: center;
+    text-shadow: 1px 1px 2px ;
+}

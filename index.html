@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thoughts</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  
+    <header class="site-header">
+        <h1></h1>
+        <P class="tagline"></P>
+    </header>
+
+<main class="container">
+  <h1>Thoughts</h1>
+
+  <form id="postForm" class="card form">
+    <label>
+      Namn
+      <input id="nameInput" placeholder="Ditt namn" />
+    </label>
+
+    <label>
+      Titel
+      <input id="titleInput" placeholder="Titel på inlägg" required />
+    </label>
+
+    <label>
+      Innehåll
+      <textarea id="contentInput" placeholder="Skriv ditt inlägg..." required></textarea>
+    </label>
+
+    <button type="submit">Publicera</button>
+  </form>
+
+  <section id="posts" aria-live="polite">
+
+
+  </section>
+
+  <footer>#<span id="year"></span></footer>
+</main>
+
+
+    <script src="app.js"></script>
+</body>
+</html>
